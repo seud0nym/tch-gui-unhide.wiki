@@ -11,5 +11,5 @@
         * [Before Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing)
         * [Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Installing)
         * [After Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/After-Installing)
-    * [Upgrading](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading)
+* [Upgrading](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading)
 * [Uninstalling](https://github.com/seud0nym/tch-gui-unhide/wiki/Uninstalling)

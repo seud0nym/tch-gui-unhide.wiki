@@ -1,6 +1,7 @@
 1. <a href="#what">What is tch-gui-unhide?</a>
 1. <a href="#why">Why not just use https://github.com/Ansuel/tch-nginx-gui?</a>
 1. <a href="#how">What does tch-gui-unhide actually do?</a>
+1. <a href="#reset">What happens if I reset to factory defaults or install a new firmware?</a>
 
 <a name="what"></a>
 
@@ -28,3 +29,8 @@ GUI changes are implemented by making edits on the existing files, or adding new
 
 Some additional executables may be installed to support features like DNS Hijacking and Bandwidth Shaping (depending on firmware version).
 
+<a name="reset"></a>
+
+## What happens if I reset to factory defaults or install a new firmware?
+
+If you reset your device, *or* restore it to a state before you applied the scripts, *or* upgrade the firmware, you will need to run `de-telstra` and `tch-gui-unhide` again!

@@ -8,9 +8,22 @@ Before commencing the installation of tch-gui-unide, you must have [acquired roo
 
 ## Pre-installation Tasks
 
+1. <a href="#download">Download and Extract the Scripts</a>
+1. <a href="#harden">Harden Your Root Access</a>
+1. <a href="#dns">Optionally Configure Additional DNS Servers</a>
+1. <a href="#extras">Optionally Install Pre-requisites for Extras scripts</a>
+
+<a name="download"></a>
+
 ### 1. Download and Extract the Scripts
 
 The best location for the scripts on your device is on a USB stick, so that if you need to reset or re-apply the firmware, the scripts will still be available without needing to upload them to the device again. Otherwise, I normally put them in the /root directory (the root user home directory) so they are available as soon as you log in without changing to another directory. /tmp is *not* suitable, as it is cleared on reboot.
+
+There are two ways to download and extract the scripts
+1. <a href="#automated">Automated</a>
+1. <a href="#manual">Manual</a>
+
+<a name="automated"></a>
 
 #### Automated (Requires internet access)
 
@@ -18,9 +31,9 @@ Download and extract the release archive directly to the device with the followi
 ```
  curl -skL https://raw.githubusercontent.com/seud0nym/tch-gui-unhide/master/get | sh -s --
 ```
-The above command will only work if run from device with a supported firmware version, with internet access.
+The above command will only work if run from device with a supported firmware version that has internet access.
 
-The [`get`](https://github.com/seud0nym/tch-gui-unhide/blob/master/get) has additional options that you can add after the `--`:
+The [`get`](https://github.com/seud0nym/tch-gui-unhide/blob/master/get) script has additional options that you can add after the `--`:
 - -d
     - Delete the extracted scripts after copying. (Ignored if neither -r or -u specified.)
 - -f version
@@ -42,11 +55,15 @@ The [`get`](https://github.com/seud0nym/tch-gui-unhide/blob/master/get) has addi
 
 **IMPORTANT**: If the `get` script reports that your bank plan is not optimal, run: `./set-optimal-bank-plan` (*WARNING: This will reboot your device*)
 
+<a name="manual"></a>
+
 #### Manual Download
 
 Alternatively, you can [download](https://github.com/seud0nym/tch-gui-unhide/releases/latest) the release for your firmware version to your computer and then upload it up to your device using WinSCP or equivalent. Run the `tar -xzvf <filename>` command to extract the release files. 
 
-**WARNING** Do NOT use WinZip to extract the files on your PC and then upload them individually - the scripts will not run!
+**WARNING**: Do *NOT* use WinZip to extract the files on your PC and then upload them individually - the scripts will not run!
+
+<a name="harden"></a>
 
 ### 2. Harden Your Root Access
 
@@ -55,6 +72,8 @@ It is recommended that you apply whatever hardening  and other configuration cha
 You can use the the [`de-telstra`](https://github.com/seud0nym/tch-gui-unhide/tree/master/utilities#de-telstra) script to harden and configure your device.
 
 Otherwise, manually apply whatever changes you wish as described on the [Hacking Technicolor site](https://hack-technicolor.readthedocs.io/en/stable/Hardening/).
+
+<a name="dns"></a>
 
 ### 3. Optionally Configure Additional DNS Servers
 
@@ -81,6 +100,8 @@ For example, my *ipv4-DNS-Servers* and *ipv6-DNS-Servers* files consists of my m
 ```
 
 Once the `tch-gui-unhide` script has been run, these servers will appear in the lists on the **Local Network** screen.
+
+<a name="extras"></a>
 
 ### 4. Optionally Install Pre-requisites for Extras scripts
 

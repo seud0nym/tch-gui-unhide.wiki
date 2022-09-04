@@ -1,0 +1,38 @@
+When a new release becomes available, an indicator will be shown in the GUI (unless the script was run with the `-vn` option).
+
+There are 3 ways to upgrade to the new release:
+
+1. <a href="#gui">GUI</a>
+1. <a href="#automated">Automated</a>
+1. <a href="#manual">Manual</a>
+
+<a name="gui"></a>
+
+## GUI Upgrade
+
+Click on the `Upgrade Available` button in the GUI when it is visible. You will be shown the changelog of enhancements and fixes since the last update you applied, and the drop-down box at the top of the screen has 3 options:
+
+### Manually Upgrade tch-gui-unhide
+
+Selecting this option will open a new browser window to allow you to download the latest release, which you will then have to manually apply. This option is most useful if you want to apply any new options to your installation.
+
+### Upgrade tch-gui-unhide Now
+
+Use this option to download and apply the upgrade automatically. When you select this option, no further interaction is required until the upgrade completes. All existing configuration options applied when you installed `tch-gui-unhide` will be retained and re-applied.
+
+### Ignore This Update
+
+If you wish to ignore this release, select the **Ignore** option to hide the `Upgrade Available` button until the next release is available. If you wish to *never* be notified of a new release through the GUI, re-run `tch-gui-unhide` with the `-vn` option.
+
+## Automated Upgrade (Requires Internet Access on the device)
+
+1. Log on to your device and change to the directory where you copied the last release.
+2. Execute: `./tch-gui-unhide -U`
+    - You do not need to re-specify the parameters you initially used when installing, as they are persisted with the installation (but you can apply any new or changed options as you require).
+
+## Manual Upgrade
+
+A manual upgrade is identical to a new installation, so just follow the instructions on the [Installation](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation#install) page.
+
+You do not need to re-specify the parameters you initially used when installing, as they are persisted with the installation (but you can apply any new or changed options as you require).
+

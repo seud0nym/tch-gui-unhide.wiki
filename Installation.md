@@ -109,7 +109,7 @@ The [extra functionality scripts](https://github.com/seud0nym/tch-gui-unhide/blo
 
 If you wish to incorporate any of the extra functionality into the GUI, you should install and configure the pre-requisites.
 
-The extra functionality scripts can be also be applied at any time in the future by re-running the `tch-gui-unhide` command
+The extra functionality scripts can be also be applied at any time in the future by re-running the `tch-gui-unhide` command.
 
 <a name="install"></a>
 

@@ -1,15 +1,15 @@
 * [Home](https://github.com/seud0nym/tch-gui-unhide/wiki)
-* Getting Started
-    * [Acquire Root Access](https://github.com/seud0nym/tch-gui-unhide/wiki/Acquire-Root-Access)
-    * [Installation](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation)
-        * [Pre-installation Tasks](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation#before)
-        * [Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation#install)
-        * [Post-installation Tasks](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation#after)
-    * [Upgrading](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading)
-* [Firmware Upgrades](https://github.com/seud0nym/tch-gui-unhide/wiki/Firmware-Upgrades)
 * GUI Features
     * [Unlocked Features](https://github.com/seud0nym/tch-gui-unhide/wiki/Unlocked-Features)
     * [Imported Features](https://github.com/seud0nym/tch-gui-unhide/wiki/Imported-Features)
     * [Added Features](https://github.com/seud0nym/tch-gui-unhide/wiki/Added-Features)
     * [Themes](https://github.com/seud0nym/tch-gui-unhide/wiki/Themes)
     * [Screen Shots](https://github.com/seud0nym/tch-gui-unhide/wiki/Screen-Shots)
+* Getting Started
+    * [Acquire Root Access](https://github.com/seud0nym/tch-gui-unhide/wiki/Acquire-Root-Access)
+    * [Installation](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation)
+        * [Before Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing)
+        * [Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Installing)
+        * [After Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/After-Installing)
+    * [Upgrading](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading)
+* [Uninstalling](https://github.com/seud0nym/tch-gui-unhide/wiki/Uninstalling)

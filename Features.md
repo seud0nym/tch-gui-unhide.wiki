@@ -1,0 +1,5 @@
+* [Unlocked Features](https://github.com/seud0nym/tch-gui-unhide/wiki/Unlocked-Features)
+* [Imported Features](https://github.com/seud0nym/tch-gui-unhide/wiki/Imported-Features)
+* [Added Features](https://github.com/seud0nym/tch-gui-unhide/wiki/Added-Features)
+* [Themes](https://github.com/seud0nym/tch-gui-unhide/wiki/Themes)
+* [Screen Shots](https://github.com/seud0nym/tch-gui-unhide/wiki/Screen-Shots)

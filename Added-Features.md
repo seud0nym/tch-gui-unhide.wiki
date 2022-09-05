@@ -15,6 +15,7 @@ New features added by `tch-gui-unhide`:
 ## Devices
 - Card auto-refreshes
 - Card also shows separately the count of WiFi devices connected via a WiFi Booster (only for devices with EasyMesh installed)
+- Device list shows MAC vendor name
 
 ## Diagnostics
 - Added Traffic monitor tab
@@ -25,6 +26,18 @@ New features added by `tch-gui-unhide`:
 - Manage DNS rewrites and custom DNS servers by domain
 - DNS Hijacking configuration
 - Intercept daemon configuration
+
+## Firewall
+- Card shows firewall status
+- Firewall GUI restructured into tabbed interface showing:
+    - Configuration, including advanced firewall settings
+    - Firewall Zones and zone traffic control rules
+    - User defined rules, which allows you to specify src and/or dest zone, and therefore create incoming, outgoing and forwarding rules in either direction (stock GUI only creates lan->wan forwarding rules)
+    - System defined rules
+    - System redirect and NAT rules
+    - Port forwarding rules (moved from WAN Services)
+    - All Packet Filter, NAT, Mangle and Raw rules
+    - If NAT Helpers card is hidden, then an extra tab is added to the firewall GUI
 
 ## Gateway
 - Card now has current device status for:
@@ -111,16 +124,4 @@ New features added by `tch-gui-unhide`:
 
 ## WiFi Boosters
 - New card for devices with EasyMesh installed
-
-## Firewall
-- Card shows firewall status
-- Firewall GUI restructured into tabbed interface showing:
-    - Configuration, including advanced firewall settings
-    - Firewall Zones and zone traffic control rules
-    - User defined rules, which allows you to specify src and/or dest zone, and therefore create incoming, outgoing and forwarding rules in either direction (stock GUI only creates lan->wan forwarding rules)
-    - System defined rules
-    - System redirect and NAT rules
-    - Port forwarding rules (moved from WAN Services)
-    - All Packet Filter, NAT, Mangle and Raw rules
-    - If NAT Helpers card is hidden, then an extra tab is added to the firewall GUI
 

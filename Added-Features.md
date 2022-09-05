@@ -102,10 +102,6 @@ New features added by `tch-gui-unhide`:
     - QoS Queue Scheduling configuration
     - configuring system and user defined traffic shapers
 
-## Time of Day
-- Card shows the Wireless Control rule count
-- Now correctly applies changes so that they work reliably
-
 ## System Extras
 - Now allows you to:
     - configure WAN/AFG SSH access
@@ -115,6 +111,10 @@ New features added by `tch-gui-unhide`:
 - Card shows call statistics (number of calls in, missed and out)
 - New Dial Plans tab to edit the dial plans
 - You can optionally show the decrypted SIP passwords on the Profiles tab
+
+## Time of Day
+- Card shows the Wireless Control rule count
+- Now correctly applies changes so that they work reliably
 
 ## WiFi
 - Card auto-updates to reflect SSID status (e.g. when Time of Day Wireless Access Controls rules enable or disable SSIDs)

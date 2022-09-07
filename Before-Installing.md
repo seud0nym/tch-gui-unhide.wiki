@@ -17,7 +17,7 @@ There are two ways to download and extract the scripts
 
 #### Automated (Requires internet access)
 
-Download and extract the release archive directly to the device with the following command:
+Download and extract the latest stable release archive directly to the device with the following command:
 ```
  curl -skL https://raw.githubusercontent.com/seud0nym/tch-gui-unhide/master/get | sh -s --
 ```
@@ -34,6 +34,8 @@ The [`get`](https://github.com/seud0nym/tch-gui-unhide/blob/master/get) script h
     - Run de-telstra after extract. (Ignored if -X specified.)
 - -k
     - Keep the downloaded archive after extracting the scripts.
+- -p
+    - Include pre-releases when determining latest version. (Ignored if -v specified.)
 - -r
     - Copy the extracted scripts to the /root directory.
 - -u

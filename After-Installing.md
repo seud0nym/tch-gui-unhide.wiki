@@ -1,6 +1,10 @@
+<a name="cache"></a>
+
 ## Clear Your Browser Cache
 
 This should not be necessary, but if you do not see the updated logo and icons, you will probably need to clear cached images and files from your browser to correctly apply the updated style sheets.
+
+<a name="cards"></a>
 
 ## Optional Card Sequencing
 

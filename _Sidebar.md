@@ -9,7 +9,13 @@
     * [Acquire Root Access](https://github.com/seud0nym/tch-gui-unhide/wiki/Acquire-Root-Access)
     * [Installation](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation)
         * [Before Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing)
+            * [Download the Scripts](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing#download)
+            * [Harden Root Access](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing#harden)
+            * *[Configure Custom DNS Servers](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing#dns) (Optional)*
+            * *[Install Extras Pre-requisites](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing#extras) (Optional)*
         * [Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Installing)
         * [After Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/After-Installing)
+            * [Clear Browser Cache](https://github.com/seud0nym/tch-gui-unhide/wiki/After-Installing#cache)
+            * *[Card Sequencing](https://github.com/seud0nym/tch-gui-unhide/wiki/After-Installing#cards) (Optional)*
 * [Upgrading](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading)
 * [Uninstalling](https://github.com/seud0nym/tch-gui-unhide/wiki/Uninstalling)

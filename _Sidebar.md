@@ -18,4 +18,8 @@
             * [Clear Browser Cache](https://github.com/seud0nym/tch-gui-unhide/wiki/After-Installing#cache)
             * *[Card Sequencing](https://github.com/seud0nym/tch-gui-unhide/wiki/After-Installing#cards) (Optional)*
 * [Upgrading](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading)
+    * [Web User Interface](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading#gui)
+    * [Automated](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading#automated)
+    * [Manual](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading#manual)
+    * [Pre-releases](https://github.com/seud0nym/tch-gui-unhide/wiki/Upgrading#pre)
 * [Uninstalling](https://github.com/seud0nym/tch-gui-unhide/wiki/Uninstalling)

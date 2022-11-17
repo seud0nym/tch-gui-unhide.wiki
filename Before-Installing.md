@@ -23,6 +23,10 @@ Download and extract the latest stable release archive directly to the device wi
 ```
 The above command will only work if run from device with a supported firmware version that has internet access.
 
+##### Optional Parameters
+
+<a name="get"></a>
+
 The [`get`](https://github.com/seud0nym/tch-gui-unhide/blob/master/get) script has additional options that you can add after the `--`:
 - -d
     - Delete the extracted scripts after copying. (Ignored if neither -r or -u specified.)

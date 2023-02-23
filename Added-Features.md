@@ -1,7 +1,7 @@
 New features added by `tch-gui-unhide`:
 
 ## Broadband
-- Card auto-updates and shows todays upload/download volume
+- Card auto-updates and shows today's upload/download volume
 - New tabs to show daily and monthly usage history on the WAN and WWAN interfaces
 - Added ability to configure a permanent WWAN connection for instantaneous failover
 
@@ -105,6 +105,8 @@ New features added by `tch-gui-unhide`:
 ## System Extras
 - Now allows you to:
     - configure WAN/AFG SSH access
+    - shows server SSH public key and fingerprint
+    - manage authorized keys
     - enable/disable iperf service (FW 18+ only)
 
 ## Telephony

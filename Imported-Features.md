@@ -20,3 +20,6 @@ The following GUI Features were imported from the [Ansuel tch-nginx-gui Custom G
 
 ## Telephony
 - Added and modified new Codecs tab
+
+## Time of Day
+- Added and modified new Do Not Disturb tab

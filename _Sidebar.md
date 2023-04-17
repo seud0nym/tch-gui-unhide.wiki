@@ -6,7 +6,6 @@
     * [Themes](https://github.com/seud0nym/tch-gui-unhide/wiki/Themes)
     * [Screen Shots](https://github.com/seud0nym/tch-gui-unhide/wiki/Screen-Shots)
 * Getting Started
-    * [Acquire Root Access](https://github.com/seud0nym/tch-gui-unhide/wiki/Acquire-Root-Access)
     * [Installation](https://github.com/seud0nym/tch-gui-unhide/wiki/Installation)
         * [Before Installing](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing)
             * [Download the Scripts](https://github.com/seud0nym/tch-gui-unhide/wiki/Before-Installing#download)
